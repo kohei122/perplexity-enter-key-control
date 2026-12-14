@@ -1,0 +1,56 @@
+{
+  "appName": {
+    "message": "Perplexity Enter Key Control (by marusin)"
+  },
+  "appNameShort": {
+    "message": "Perplexity Enter Key Control"
+  },
+  "appDescription": {
+    "message": "ป้องกันการส่งข้อความโดยไม่ตั้งใจเมื่อต้องการขึ้นบรรทัดใหม่ใน Perplexity"
+  },
+  "enableEnterControl": {
+    "message": "เปิดใช้การควบคุมปุ่ม Enter"
+  },
+  "sendKey": {
+    "message": "คีย์ลัดสำหรับส่ง"
+  },
+  "modeShift": {
+    "message": "Shift+Enter"
+  },
+  "modeCtrl": {
+    "message": "Ctrl+Enter"
+  },
+  "modeCmd": {
+    "message": "Cmd+Enter"
+  },
+  "modeCombo": {
+    "message": "Shift+Ctrl+Enter"
+  },
+  "modeShiftCmd": {
+    "message": "Shift+Cmd+Enter"
+  },
+  "modeBoth": {
+    "message": "Shift+Enter / Ctrl+Enter"
+  },
+  "modeBothMac": {
+    "message": "Shift / Ctrl / Cmd + Enter"
+  },
+  "language": {
+    "message": "ภาษา"
+  },
+  "languageSetting": {
+    "message": "ภาษาที่แสดง"
+  },
+  "versionLabel": {
+    "message": "เวอร์ชัน"
+  },
+  "otherExtensions": {
+    "message": "ดูส่วนขยาย Chrome"
+  },
+  "languageAuto": {
+    "message": "อัตโนมัติ"
+  },
+  "openSecondarySettings": {
+    "message": "เปิดการตั้งค่าเพิ่มเติม"
+  }
+}

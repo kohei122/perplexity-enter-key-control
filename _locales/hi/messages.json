@@ -1,0 +1,56 @@
+{
+  "appName": {
+    "message": "Perplexity Enter Key Control (by marusin)"
+  },
+  "appNameShort": {
+    "message": "Perplexity Enter Key Control"
+  },
+  "appDescription": {
+    "message": "Perplexity में नई पंक्ति शुरू करते समय गलती से संदेश भेजने से बचें।"
+  },
+  "enableEnterControl": {
+    "message": "Enter कुंजी का नियंत्रण चालू करें"
+  },
+  "sendKey": {
+    "message": "भेजने का शॉर्टकट"
+  },
+  "modeShift": {
+    "message": "Shift+Enter"
+  },
+  "modeCtrl": {
+    "message": "Ctrl+Enter"
+  },
+  "modeCmd": {
+    "message": "Cmd+Enter"
+  },
+  "modeCombo": {
+    "message": "Shift+Ctrl+Enter"
+  },
+  "modeShiftCmd": {
+    "message": "Shift+Cmd+Enter"
+  },
+  "modeBoth": {
+    "message": "Shift+Enter / Ctrl+Enter"
+  },
+  "modeBothMac": {
+    "message": "Shift / Ctrl / Cmd + Enter"
+  },
+  "language": {
+    "message": "भाषा"
+  },
+  "languageSetting": {
+    "message": "इंटरफ़ेस की भाषा"
+  },
+  "versionLabel": {
+    "message": "संस्करण"
+  },
+  "otherExtensions": {
+    "message": "Chrome एक्सटेंशन देखें"
+  },
+  "languageAuto": {
+    "message": "अपने आप"
+  },
+  "openSecondarySettings": {
+    "message": "अतिरिक्त सेटिंग खोलें"
+  }
+}

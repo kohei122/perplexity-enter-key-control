@@ -46,5 +46,11 @@
   },
   "otherExtensions": {
     "message": "Chrome 확장 프로그램 보기"
+  },
+  "languageAuto": {
+    "message": "자동"
+  },
+  "openSecondarySettings": {
+    "message": "추가 설정 열기"
   }
 }

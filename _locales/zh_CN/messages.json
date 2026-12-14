@@ -46,5 +46,11 @@
   },
   "otherExtensions": {
     "message": "查看 Chrome 扩展程序"
+  },
+  "languageAuto": {
+    "message": "自动"
+  },
+  "openSecondarySettings": {
+    "message": "打开更多设置"
   }
 }

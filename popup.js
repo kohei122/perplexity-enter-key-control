@@ -4,7 +4,7 @@ const DEFAULT_SETTINGS = {
 };
 const DEV_FORCE_MAC_PLATFORM_KEY = "devForceMacPlatform";
 const FORCE_LANG_STORAGE_KEY = "forceLang";
-const FORCE_LANGS = ["en", "ja", "ko", "zh_CN", "zh_TW", "es", "pt_BR"];
+const FORCE_LANGS = ["en", "ja", "ko", "zh_CN", "zh_TW", "es", "pt_BR", "fr", "de", "it", "ru", "hi", "id", "vi", "th", "tr", "ar", "nl", "pl", "uk"];
 const OTHER_EXTENSIONS_URL = "https://chromewebstore.google.com/search/(by%20marusin)?hl=ja&authuser=0";
 const CONTENT_SCRIPT_FILE = "content.js";
 
@@ -72,6 +72,12 @@ function getMessage(key, forcedMessages) {
 }
 
 function applyPopupTexts(forcedMessages) {
+  const languageSetting = getMessage("languageSetting", forcedMessages);
+  if (languageSelect) {
+    languageSelect.setAttribute("aria-label", languageSetting);
+    languageSelect.options[0].textContent = getMessage("languageAuto", forcedMessages);
+  }
+  if (secondaryToggle) secondaryToggle.setAttribute("aria-label", getMessage("openSecondarySettings", forcedMessages));
   const appName = getMessage("appNameShort", forcedMessages);
   if (appName) document.title = appName;
   if (appHeader && appName) appHeader.textContent = appName;
@@ -117,6 +123,7 @@ function renderModeOptions(isMac, selectedMode, forcedMessages) {
     radio.value = option.value;
     radio.checked = option.value === selectedMode;
 
+    text.dir = "ltr";
     text.textContent = getMessage(option.labelKey, forcedMessages);
 
     label.append(radio, " ", text);
@@ -124,20 +131,30 @@ function renderModeOptions(isMac, selectedMode, forcedMessages) {
   }
 }
 
+function inferMacFromNavigator() {
+  const nav = globalThis.navigator;
+  const hintsPlatform = nav?.userAgentData?.platform?.trim();
+  if (hintsPlatform) return /^(macOS|Mac OS|Mac)$/i.test(hintsPlatform);
+  return /^(MacIntel|MacPPC|Mac68K|Mac)$/i.test(nav?.platform?.trim() ?? "");
+}
+
 function getIsMacPlatform() {
   return new Promise((resolve) => {
-    if (typeof chrome === "undefined" || !chrome.runtime?.getPlatformInfo) {
-      resolve(false);
+    const fallback = inferMacFromNavigator();
+    const runtime = globalThis.chrome?.runtime;
+    // The content script's runtime API does not expose getPlatformInfo in Chrome.
+    if (typeof runtime?.getPlatformInfo !== "function") {
+      resolve(fallback);
       return;
     }
 
-    chrome.runtime.getPlatformInfo((info) => {
-      if (chrome.runtime.lastError) {
-        resolve(false);
-        return;
-      }
-      resolve(info?.os === "mac");
-    });
+    try {
+      runtime.getPlatformInfo((info) => {
+        resolve(runtime.lastError || !info?.os ? fallback : info.os === "mac");
+      });
+    } catch {
+      resolve(fallback);
+    }
   });
 }
 
@@ -223,6 +240,9 @@ async function initializePopup() {
   ]);
   isMacPlatform = isMac;
   currentForcedMessages = forcedMessages;
+  const locale = (forcedMessages ? forceLang : chrome.i18n.getUILanguage()).replace(/_/g, "-");
+  document.documentElement.lang = locale;
+  document.documentElement.dir = locale.split("-")[0] === "ar" ? "rtl" : "ltr";
 
   injectContentScriptIntoActiveTab();
   setupSecondarySection();

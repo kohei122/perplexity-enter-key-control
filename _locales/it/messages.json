@@ -1,0 +1,56 @@
+{
+  "appName": {
+    "message": "Perplexity Enter Key Control (by marusin)"
+  },
+  "appNameShort": {
+    "message": "Perplexity Enter Key Control"
+  },
+  "appDescription": {
+    "message": "Evita gli invii accidentali quando vuoi andare a capo in Perplexity."
+  },
+  "enableEnterControl": {
+    "message": "Attiva il controllo del tasto Invio"
+  },
+  "sendKey": {
+    "message": "Scorciatoia per inviare"
+  },
+  "modeShift": {
+    "message": "Shift+Enter"
+  },
+  "modeCtrl": {
+    "message": "Ctrl+Enter"
+  },
+  "modeCmd": {
+    "message": "Cmd+Enter"
+  },
+  "modeCombo": {
+    "message": "Shift+Ctrl+Enter"
+  },
+  "modeShiftCmd": {
+    "message": "Shift+Cmd+Enter"
+  },
+  "modeBoth": {
+    "message": "Shift+Enter / Ctrl+Enter"
+  },
+  "modeBothMac": {
+    "message": "Shift / Ctrl / Cmd + Enter"
+  },
+  "language": {
+    "message": "Lingua"
+  },
+  "languageSetting": {
+    "message": "Lingua dell’interfaccia"
+  },
+  "versionLabel": {
+    "message": "Versione"
+  },
+  "otherExtensions": {
+    "message": "Visualizza le estensioni di Chrome"
+  },
+  "languageAuto": {
+    "message": "Automatica"
+  },
+  "openSecondarySettings": {
+    "message": "Apri le impostazioni aggiuntive"
+  }
+}

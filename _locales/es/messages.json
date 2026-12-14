@@ -46,5 +46,11 @@
   },
   "otherExtensions": {
     "message": "Ver extensiones de Chrome"
+  },
+  "languageAuto": {
+    "message": "Automático"
+  },
+  "openSecondarySettings": {
+    "message": "Abrir ajustes adicionales"
   }
 }

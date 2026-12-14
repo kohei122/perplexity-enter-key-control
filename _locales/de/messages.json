@@ -1,0 +1,56 @@
+{
+  "appName": {
+    "message": "Perplexity Enter Key Control (by marusin)"
+  },
+  "appNameShort": {
+    "message": "Perplexity Enter Key Control"
+  },
+  "appDescription": {
+    "message": "Verhindert versehentliches Senden, wenn Sie in Perplexity einen Zeilenumbruch einfügen möchten."
+  },
+  "enableEnterControl": {
+    "message": "Steuerung der Eingabetaste aktivieren"
+  },
+  "sendKey": {
+    "message": "Tastenkürzel zum Senden"
+  },
+  "modeShift": {
+    "message": "Shift+Enter"
+  },
+  "modeCtrl": {
+    "message": "Ctrl+Enter"
+  },
+  "modeCmd": {
+    "message": "Cmd+Enter"
+  },
+  "modeCombo": {
+    "message": "Shift+Ctrl+Enter"
+  },
+  "modeShiftCmd": {
+    "message": "Shift+Cmd+Enter"
+  },
+  "modeBoth": {
+    "message": "Shift+Enter / Ctrl+Enter"
+  },
+  "modeBothMac": {
+    "message": "Shift / Ctrl / Cmd + Enter"
+  },
+  "language": {
+    "message": "Sprache"
+  },
+  "languageSetting": {
+    "message": "Anzeigesprache"
+  },
+  "versionLabel": {
+    "message": "Version"
+  },
+  "otherExtensions": {
+    "message": "Chrome-Erweiterungen ansehen"
+  },
+  "languageAuto": {
+    "message": "Automatisch"
+  },
+  "openSecondarySettings": {
+    "message": "Weitere Einstellungen öffnen"
+  }
+}

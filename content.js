@@ -227,20 +227,30 @@ function sanitizeEnabled(enabled) {
   return true;
 }
 
+function inferMacFromNavigator() {
+  const nav = globalThis.navigator;
+  const hintsPlatform = nav?.userAgentData?.platform?.trim();
+  if (hintsPlatform) return /^(macOS|Mac OS|Mac)$/i.test(hintsPlatform);
+  return /^(MacIntel|MacPPC|Mac68K|Mac)$/i.test(nav?.platform?.trim() ?? "");
+}
+
 function getIsMacPlatform() {
   return new Promise((resolve) => {
-    if (typeof chrome === "undefined" || !chrome.runtime?.getPlatformInfo) {
-      resolve(false);
+    const fallback = inferMacFromNavigator();
+    const runtime = globalThis.chrome?.runtime;
+    // The content script's runtime API does not expose getPlatformInfo in Chrome.
+    if (typeof runtime?.getPlatformInfo !== "function") {
+      resolve(fallback);
       return;
     }
 
-    chrome.runtime.getPlatformInfo((info) => {
-      if (chrome.runtime.lastError) {
-        resolve(false);
-        return;
-      }
-      resolve(info?.os === "mac");
-    });
+    try {
+      runtime.getPlatformInfo((info) => {
+        resolve(runtime.lastError || !info?.os ? fallback : info.os === "mac");
+      });
+    } catch {
+      resolve(fallback);
+    }
   });
 }
 

@@ -1,0 +1,56 @@
+{
+  "appName": {
+    "message": "Perplexity Enter Key Control (by marusin)"
+  },
+  "appNameShort": {
+    "message": "Perplexity Enter Key Control"
+  },
+  "appDescription": {
+    "message": "Уникайте випадкового надсилання повідомлень, коли потрібно перейти на новий рядок у Perplexity."
+  },
+  "enableEnterControl": {
+    "message": "Увімкнути керування клавішею Enter"
+  },
+  "sendKey": {
+    "message": "Комбінація для надсилання"
+  },
+  "modeShift": {
+    "message": "Shift+Enter"
+  },
+  "modeCtrl": {
+    "message": "Ctrl+Enter"
+  },
+  "modeCmd": {
+    "message": "Cmd+Enter"
+  },
+  "modeCombo": {
+    "message": "Shift+Ctrl+Enter"
+  },
+  "modeShiftCmd": {
+    "message": "Shift+Cmd+Enter"
+  },
+  "modeBoth": {
+    "message": "Shift+Enter / Ctrl+Enter"
+  },
+  "modeBothMac": {
+    "message": "Shift / Ctrl / Cmd + Enter"
+  },
+  "language": {
+    "message": "Мова"
+  },
+  "languageSetting": {
+    "message": "Мова інтерфейсу"
+  },
+  "versionLabel": {
+    "message": "Версія"
+  },
+  "otherExtensions": {
+    "message": "Переглянути розширення Chrome"
+  },
+  "languageAuto": {
+    "message": "Автоматично"
+  },
+  "openSecondarySettings": {
+    "message": "Відкрити додаткові налаштування"
+  }
+}

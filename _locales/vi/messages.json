@@ -1,0 +1,56 @@
+{
+  "appName": {
+    "message": "Perplexity Enter Key Control (by marusin)"
+  },
+  "appNameShort": {
+    "message": "Perplexity Enter Key Control"
+  },
+  "appDescription": {
+    "message": "Tránh vô tình gửi tin nhắn khi muốn xuống dòng trong Perplexity."
+  },
+  "enableEnterControl": {
+    "message": "Bật điều khiển phím Enter"
+  },
+  "sendKey": {
+    "message": "Phím tắt để gửi"
+  },
+  "modeShift": {
+    "message": "Shift+Enter"
+  },
+  "modeCtrl": {
+    "message": "Ctrl+Enter"
+  },
+  "modeCmd": {
+    "message": "Cmd+Enter"
+  },
+  "modeCombo": {
+    "message": "Shift+Ctrl+Enter"
+  },
+  "modeShiftCmd": {
+    "message": "Shift+Cmd+Enter"
+  },
+  "modeBoth": {
+    "message": "Shift+Enter / Ctrl+Enter"
+  },
+  "modeBothMac": {
+    "message": "Shift / Ctrl / Cmd + Enter"
+  },
+  "language": {
+    "message": "Ngôn ngữ"
+  },
+  "languageSetting": {
+    "message": "Ngôn ngữ giao diện"
+  },
+  "versionLabel": {
+    "message": "Phiên bản"
+  },
+  "otherExtensions": {
+    "message": "Xem tiện ích Chrome"
+  },
+  "languageAuto": {
+    "message": "Tự động"
+  },
+  "openSecondarySettings": {
+    "message": "Mở cài đặt bổ sung"
+  }
+}
